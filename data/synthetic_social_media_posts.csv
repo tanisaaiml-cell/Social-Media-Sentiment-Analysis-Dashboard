@@ -1,0 +1,361 @@
+post_id,source,brand,text,sentiment,likes,shares,comments
+POST-0104,Instagram,Amazon,"I love this Amazon delivery, it is amazing and very useful!",positive,2544,156,122
+POST-0051,Facebook,Zomato,Best purchase this month. Zomato delivered outstanding quality.,positive,297,9,234
+POST-0212,Product Review,Flipkart,The product quality is poor and not worth the money.,negative,1761,462,116
+POST-0171,Twitter/X,Netflix,"The new app is confusing, slow and full of bugs.",negative,229,300,183
+POST-0319,YouTube,Uber,The delivery estimate says it will arrive tomorrow.,neutral,168,29,41
+POST-0088,Facebook,Uber,"Fast delivery, clean packaging, and a very good experience.",positive,1826,162,380
+POST-0179,Product Review,Netflix,Bad service. I will not recommend this brand to anyone.,negative,1124,8,289
+POST-0322,Product Review,Myntra,The price is similar to other options in the market.,neutral,1218,464,37
+POST-0002,Twitter/X,Flipkart,The app update is fantastic and much easier to use.,positive,1728,32,15
+POST-0251,YouTube,Myntra,The app has a new update with some changes.,neutral,2066,661,88
+POST-0037,Product Review,Myntra,"Great experience with Myntra, the app was excellent.",positive,248,412,372
+POST-0162,Product Review,Paytm,The product quality is poor and not worth the money.,negative,2342,392,119
+POST-0057,Product Review,Paytm,Customer support solved my issue quickly. Thank you Paytm!,positive,2070,500,128
+POST-0133,Facebook,Swiggy,Refund process is painful and support keeps delaying.,negative,1813,304,301
+POST-0048,Instagram,Flipkart,The app update is fantastic and much easier to use.,positive,2435,40,317
+POST-0211,App Review,Netflix,My order arrived damaged and nobody responded properly.,negative,1762,101,359
+POST-0207,Facebook,Spotify,"Very disappointed with Spotify, the support is terrible.",negative,249,490,205
+POST-0120,Twitter/X,Myntra,"Great experience with Myntra, the payment was excellent.",positive,1205,226,207
+POST-0010,Instagram,Netflix,"Great experience with Netflix, the service was excellent.",positive,1556,284,232
+POST-0011,YouTube,Paytm,Best purchase this month. Paytm delivered outstanding quality.,positive,858,686,136
+POST-0122,Facebook,Spotify,The offer looked fake and the final price was higher.,negative,1354,360,359
+POST-0028,Product Review,Zomato,I am satisfied with the product and would recommend it.,positive,2251,169,135
+POST-0161,YouTube,Myntra,The offer looked fake and the final price was higher.,negative,2225,386,233
+POST-0348,Product Review,Zomato,The product is available online and in selected stores.,neutral,1680,513,396
+POST-0027,Twitter/X,Uber,I am satisfied with the product and would recommend it.,positive,283,778,272
+POST-0243,Product Review,Flipkart,I saw the advertisement but have not used the product yet.,neutral,1900,772,288
+POST-0176,Twitter/X,Spotify,Refund process is painful and support keeps delaying.,negative,1415,601,153
+POST-0167,App Review,Netflix,Bad service. I will not recommend this brand to anyone.,negative,2661,82,168
+POST-0187,YouTube,Airtel,Worst experience ever. The app crashed again and again.,negative,1616,14,135
+POST-0078,Twitter/X,Airtel,Customer support solved my issue quickly. Thank you Airtel!,positive,1175,215,220
+POST-0289,Facebook,Netflix,The new feature is now visible in my account.,neutral,1939,259,18
+POST-0127,Instagram,Amazon,I am frustrated because Amazon ignored my complaint.,negative,186,55,283
+POST-0284,Product Review,Paytm,I received the support from Paytm today.,neutral,1462,69,176
+POST-0070,Twitter/X,Paytm,Customer support solved my issue quickly. Thank you Paytm!,positive,731,594,135
+POST-0159,App Review,Airtel,I am frustrated because Airtel ignored my complaint.,negative,10,289,371
+POST-0080,Facebook,Swiggy,"Super happy with the service, Swiggy really impressed me.",positive,2698,86,145
+POST-0075,Product Review,Paytm,Customer support solved my issue quickly. Thank you Paytm!,positive,2077,316,341
+POST-0241,Product Review,Paytm,I will try the service this week and share feedback later.,neutral,967,105,74
+POST-0225,Facebook,Swiggy,Refund process is painful and support keeps delaying.,negative,1396,161,189
+POST-0281,Facebook,Swiggy,I will try the service this week and share feedback later.,neutral,2721,684,43
+POST-0125,YouTube,Swiggy,My order arrived damaged and nobody responded properly.,negative,2148,611,144
+POST-0278,Product Review,Swiggy,The delivery estimate says it will arrive tomorrow.,neutral,1872,64,56
+POST-0260,Instagram,Paytm,The product is available online and in selected stores.,neutral,1399,784,248
+POST-0236,Facebook,Airtel,Bad service. I will not recommend this brand to anyone.,negative,1185,117,207
+POST-0357,Product Review,Myntra,I saw the advertisement but have not used the product yet.,neutral,876,206,275
+POST-0228,App Review,Airtel,Refund process is painful and support keeps delaying.,negative,1696,279,110
+POST-0353,YouTube,Netflix,The brand announced a new campaign yesterday.,neutral,2887,212,353
+POST-0044,YouTube,Zomato,"The new delivery from Zomato is smooth, fast and reliable.",positive,239,593,376
+POST-0025,App Review,Zomato,"I love this Zomato campaign, it is amazing and very useful!",positive,2453,331,250
+POST-0199,Twitter/X,Uber,"The new app is confusing, slow and full of bugs.",negative,997,128,289
+POST-0288,Instagram,Amazon,I received the support from Amazon today.,neutral,817,42,161
+POST-0226,App Review,Netflix,My order arrived damaged and nobody responded properly.,negative,347,53,79
+POST-0352,Facebook,Netflix,The product is available online and in selected stores.,neutral,1009,285,285
+POST-0297,Product Review,Amazon,The price is similar to other options in the market.,neutral,1488,525,383
+POST-0151,Facebook,Spotify,"Very disappointed with Spotify, the payment is terrible.",negative,768,530,185
+POST-0234,Product Review,Spotify,"The new campaign is confusing, slow and full of bugs.",negative,295,406,379
+POST-0092,Instagram,Zomato,The campaign was creative and the offer felt valuable.,positive,2842,156,361
+POST-0073,Product Review,Netflix,The campaign was creative and the offer felt valuable.,positive,6,532,275
+POST-0273,Twitter/X,Paytm,My order status changed to shipped this morning.,neutral,405,731,332
+POST-0154,Instagram,Amazon,Delivery was late and customer support did not help.,negative,1272,564,7
+POST-0022,Twitter/X,Netflix,Customer support solved my issue quickly. Thank you Netflix!,positive,1780,161,232
+POST-0014,Twitter/X,Swiggy,"The new offer from Swiggy is smooth, fast and reliable.",positive,131,323,205
+POST-0266,Facebook,Swiggy,The product is available online and in selected stores.,neutral,1506,694,292
+POST-0276,Instagram,Netflix,The new feature is now visible in my account.,neutral,2978,623,270
+POST-0050,Product Review,Netflix,Best purchase this month. Netflix delivered outstanding quality.,positive,977,271,202
+POST-0123,YouTube,Myntra,I am frustrated because Myntra ignored my complaint.,negative,944,123,369
+POST-0272,App Review,Amazon,My order status changed to shipped this morning.,neutral,965,395,41
+POST-0354,Facebook,Myntra,My order status changed to shipped this morning.,neutral,2295,738,140
+POST-0256,Twitter/X,Zomato,The delivery estimate says it will arrive tomorrow.,neutral,2718,144,179
+POST-0129,Facebook,Netflix,Refund process is painful and support keeps delaying.,negative,1395,188,26
+POST-0106,Instagram,Netflix,The app update is fantastic and much easier to use.,positive,2487,765,367
+POST-0203,Instagram,Amazon,My order arrived damaged and nobody responded properly.,negative,1326,16,89
+POST-0217,Facebook,Paytm,"The new service is confusing, slow and full of bugs.",negative,2725,768,216
+POST-0142,Product Review,Flipkart,I am frustrated because Flipkart ignored my complaint.,negative,2866,412,139
+POST-0268,App Review,Zomato,I will try the service this week and share feedback later.,neutral,1024,53,328
+POST-0263,App Review,Uber,The price is similar to other options in the market.,neutral,631,166,92
+POST-0218,App Review,Amazon,I am frustrated because Amazon ignored my complaint.,negative,1440,106,295
+POST-0110,YouTube,Uber,"Fast delivery, clean packaging, and a very good experience.",positive,1754,677,189
+POST-0163,YouTube,Airtel,Refund process is painful and support keeps delaying.,negative,2888,390,197
+POST-0257,Instagram,Netflix,The delivery estimate says it will arrive tomorrow.,neutral,2903,86,158
+POST-0200,App Review,Swiggy,The product quality is poor and not worth the money.,negative,2401,221,119
+POST-0054,App Review,Zomato,Customer support solved my issue quickly. Thank you Zomato!,positive,2505,669,270
+POST-0247,Facebook,Netflix,I received the payment from Netflix today.,neutral,233,377,146
+POST-0068,Facebook,Amazon,Best purchase this month. Amazon delivered outstanding quality.,positive,1141,71,395
+POST-0215,Twitter/X,Myntra,Worst experience ever. The app crashed again and again.,negative,381,442,49
+POST-0086,App Review,Myntra,"The new app from Myntra is smooth, fast and reliable.",positive,497,467,68
+POST-0083,Facebook,Uber,The campaign was creative and the offer felt valuable.,positive,2579,589,99
+POST-0296,Twitter/X,Paytm,My order status changed to shipped this morning.,neutral,2518,445,140
+POST-0007,YouTube,Paytm,"I love this Paytm experience, it is amazing and very useful!",positive,2988,470,274
+POST-0220,Twitter/X,Spotify,I am frustrated because Spotify ignored my complaint.,negative,2351,231,219
+POST-0267,YouTube,Myntra,The price is similar to other options in the market.,neutral,2059,540,214
+POST-0324,Instagram,Paytm,My order status changed to shipped this morning.,neutral,2942,326,375
+POST-0227,Twitter/X,Zomato,Worst experience ever. The app crashed again and again.,negative,1114,453,338
+POST-0355,App Review,Netflix,The new feature is now visible in my account.,neutral,1555,404,176
+POST-0023,App Review,Amazon,"Super happy with the service, Amazon really impressed me.",positive,2079,108,320
+POST-0293,Twitter/X,Flipkart,The price is similar to other options in the market.,neutral,2467,184,279
+POST-0076,Facebook,Airtel,Customer support solved my issue quickly. Thank you Airtel!,positive,2270,130,98
+POST-0292,Product Review,Zomato,I saw the advertisement but have not used the product yet.,neutral,1504,531,136
+POST-0124,Twitter/X,Swiggy,The offer looked fake and the final price was higher.,negative,2826,189,98
+POST-0036,Product Review,Flipkart,The campaign was creative and the offer felt valuable.,positive,1451,433,210
+POST-0210,Product Review,Uber,"The new campaign is confusing, slow and full of bugs.",negative,1560,611,271
+POST-0356,Twitter/X,Zomato,The brand announced a new campaign yesterday.,neutral,2925,80,177
+POST-0295,App Review,Netflix,The price is similar to other options in the market.,neutral,682,706,227
+POST-0067,Facebook,Swiggy,Best purchase this month. Swiggy delivered outstanding quality.,positive,1250,233,114
+POST-0085,Facebook,Amazon,"The new service from Amazon is smooth, fast and reliable.",positive,720,712,265
+POST-0252,Product Review,Amazon,I saw the advertisement but have not used the product yet.,neutral,1799,536,267
+POST-0230,App Review,Uber,I am frustrated because Uber ignored my complaint.,negative,186,225,202
+POST-0178,Facebook,Flipkart,My order arrived damaged and nobody responded properly.,negative,1470,588,151
+POST-0042,Instagram,Airtel,The campaign was creative and the offer felt valuable.,positive,8,399,135
+POST-0156,Product Review,Zomato,I am frustrated because Zomato ignored my complaint.,negative,2084,722,139
+POST-0087,App Review,Myntra,The app update is fantastic and much easier to use.,positive,1299,773,226
+POST-0302,YouTube,Paytm,The brand announced a new campaign yesterday.,neutral,1022,116,13
+POST-0157,Facebook,Airtel,The product quality is poor and not worth the money.,negative,1870,564,74
+POST-0116,Twitter/X,Airtel,I am satisfied with the product and would recommend it.,positive,1331,186,249
+POST-0041,Instagram,Flipkart,The campaign was creative and the offer felt valuable.,positive,1989,492,109
+POST-0183,Product Review,Uber,Delivery was late and customer support did not help.,negative,369,302,167
+POST-0094,Instagram,Airtel,The campaign was creative and the offer felt valuable.,positive,1595,788,299
+POST-0195,Facebook,Myntra,I am frustrated because Myntra ignored my complaint.,negative,134,706,189
+POST-0182,Product Review,Zomato,"Very disappointed with Zomato, the service is terrible.",negative,1265,451,17
+POST-0250,App Review,Swiggy,I saw the advertisement but have not used the product yet.,neutral,2053,154,31
+POST-0038,Instagram,Paytm,"The new service from Paytm is smooth, fast and reliable.",positive,779,549,229
+POST-0065,Instagram,Airtel,Best purchase this month. Airtel delivered outstanding quality.,positive,1686,685,376
+POST-0164,Twitter/X,Zomato,Delivery was late and customer support did not help.,negative,2057,604,169
+POST-0306,Product Review,Myntra,My order status changed to shipped this morning.,neutral,2735,355,363
+POST-0100,Instagram,Zomato,"I love this Zomato payment, it is amazing and very useful!",positive,1065,388,167
+POST-0111,Product Review,Flipkart,Best purchase this month. Flipkart delivered outstanding quality.,positive,51,430,250
+POST-0323,Facebook,Amazon,The price is similar to other options in the market.,neutral,1983,475,104
+POST-0255,YouTube,Spotify,The brand announced a new campaign yesterday.,neutral,2964,672,308
+POST-0060,App Review,Spotify,"I love this Spotify subscription, it is amazing and very useful!",positive,458,77,353
+POST-0298,Instagram,Zomato,The delivery estimate says it will arrive tomorrow.,neutral,2777,800,224
+POST-0359,Instagram,Uber,I received the delivery from Uber today.,neutral,2743,543,115
+POST-0193,Instagram,Swiggy,Bad service. I will not recommend this brand to anyone.,negative,1858,379,343
+POST-0063,Product Review,Swiggy,"Great experience with Swiggy, the delivery was excellent.",positive,1448,798,286
+POST-0013,Facebook,Zomato,Customer support solved my issue quickly. Thank you Zomato!,positive,2621,704,285
+POST-0174,App Review,Swiggy,Delivery was late and customer support did not help.,negative,951,472,326
+POST-0143,Facebook,Spotify,Refund process is painful and support keeps delaying.,negative,329,612,20
+POST-0026,YouTube,Amazon,Customer support solved my issue quickly. Thank you Amazon!,positive,980,59,123
+POST-0249,Product Review,Uber,I received the campaign from Uber today.,neutral,1842,585,333
+POST-0222,Instagram,Netflix,I am frustrated because Netflix ignored my complaint.,negative,2878,780,158
+POST-0062,Twitter/X,Airtel,Customer support solved my issue quickly. Thank you Airtel!,positive,1493,40,183
+POST-0328,YouTube,Swiggy,The delivery estimate says it will arrive tomorrow.,neutral,2953,320,97
+POST-0177,Facebook,Airtel,I am frustrated because Airtel ignored my complaint.,negative,815,393,247
+POST-0221,App Review,Spotify,The offer looked fake and the final price was higher.,negative,107,623,336
+POST-0339,Facebook,Myntra,I will try the service this week and share feedback later.,neutral,2483,527,71
+POST-0341,YouTube,Netflix,The new feature is now visible in my account.,neutral,2087,545,250
+POST-0358,Product Review,Netflix,The brand announced a new campaign yesterday.,neutral,562,111,315
+POST-0040,Twitter/X,Myntra,"I love this Myntra campaign, it is amazing and very useful!",positive,2671,553,7
+POST-0286,Product Review,Spotify,I will try the service this week and share feedback later.,neutral,2804,475,356
+POST-0118,Twitter/X,Netflix,"Fast delivery, clean packaging, and a very good experience.",positive,782,87,123
+POST-0332,App Review,Myntra,I received the support from Myntra today.,neutral,440,441,68
+POST-0059,Product Review,Paytm,Customer support solved my issue quickly. Thank you Paytm!,positive,661,759,226
+POST-0223,Twitter/X,Paytm,Delivery was late and customer support did not help.,negative,586,579,336
+POST-0283,Facebook,Spotify,I saw the advertisement but have not used the product yet.,neutral,178,650,198
+POST-0316,Twitter/X,Spotify,The brand announced a new campaign yesterday.,neutral,804,650,282
+POST-0314,App Review,Zomato,I received the subscription from Zomato today.,neutral,508,530,78
+POST-0205,Facebook,Flipkart,"The new payment is confusing, slow and full of bugs.",negative,2102,607,55
+POST-0077,Product Review,Airtel,"Super happy with the service, Airtel really impressed me.",positive,2521,582,154
+POST-0201,App Review,Paytm,"Very disappointed with Paytm, the product is terrible.",negative,1135,148,66
+POST-0198,Facebook,Swiggy,Worst experience ever. The app crashed again and again.,negative,2714,217,328
+POST-0312,Product Review,Zomato,The app has a new update with some changes.,neutral,1843,477,348
+POST-0033,Twitter/X,Amazon,"I love this Amazon delivery, it is amazing and very useful!",positive,1353,72,263
+POST-0262,Product Review,Spotify,The new feature is now visible in my account.,neutral,154,677,172
+POST-0101,YouTube,Swiggy,Best purchase this month. Swiggy delivered outstanding quality.,positive,1552,284,385
+POST-0231,Twitter/X,Uber,The product quality is poor and not worth the money.,negative,1234,216,392
+POST-0343,App Review,Flipkart,The brand announced a new campaign yesterday.,neutral,2970,704,322
+POST-0344,Facebook,Amazon,The brand announced a new campaign yesterday.,neutral,2685,794,296
+POST-0301,Facebook,Paytm,The app has a new update with some changes.,neutral,2350,140,271
+POST-0190,App Review,Myntra,The offer looked fake and the final price was higher.,negative,1343,624,113
+POST-0188,Facebook,Spotify,"The new service is confusing, slow and full of bugs.",negative,2755,766,344
+POST-0311,App Review,Airtel,The price is similar to other options in the market.,neutral,1677,588,37
+POST-0248,App Review,Flipkart,The delivery estimate says it will arrive tomorrow.,neutral,2076,393,236
+POST-0333,Facebook,Netflix,My order status changed to shipped this morning.,neutral,185,410,26
+POST-0097,Facebook,Swiggy,I am satisfied with the product and would recommend it.,positive,118,398,172
+POST-0216,App Review,Paytm,"Very disappointed with Paytm, the product is terrible.",negative,2402,575,287
+POST-0098,Facebook,Airtel,"Super happy with the service, Airtel really impressed me.",positive,2548,546,13
+POST-0307,App Review,Flipkart,The brand announced a new campaign yesterday.,neutral,1228,161,364
+POST-0108,Facebook,Uber,"The new subscription from Uber is smooth, fast and reliable.",positive,311,606,353
+POST-0290,YouTube,Swiggy,I received the support from Swiggy today.,neutral,2685,339,139
+POST-0347,Instagram,Uber,I received the service from Uber today.,neutral,1806,321,214
+POST-0035,Facebook,Uber,"The new experience from Uber is smooth, fast and reliable.",positive,1937,416,97
+POST-0047,App Review,Zomato,"Great experience with Zomato, the service was excellent.",positive,2765,240,206
+POST-0105,Product Review,Zomato,"Great experience with Zomato, the payment was excellent.",positive,2310,223,238
+POST-0074,Facebook,Swiggy,"Great experience with Swiggy, the offer was excellent.",positive,2720,338,319
+POST-0009,Instagram,Paytm,"Great experience with Paytm, the experience was excellent.",positive,187,677,116
+POST-0277,YouTube,Airtel,The product is available online and in selected stores.,neutral,1233,124,24
+POST-0018,Instagram,Airtel,"Super happy with the service, Airtel really impressed me.",positive,2087,505,46
+POST-0238,Twitter/X,Flipkart,The product quality is poor and not worth the money.,negative,1784,603,205
+POST-0139,Product Review,Swiggy,My order arrived damaged and nobody responded properly.,negative,2708,202,217
+POST-0017,App Review,Swiggy,Customer support solved my issue quickly. Thank you Swiggy!,positive,2394,438,298
+POST-0180,Product Review,Amazon,Refund process is painful and support keeps delaying.,negative,1172,794,117
+POST-0089,YouTube,Myntra,"The new payment from Myntra is smooth, fast and reliable.",positive,2611,283,392
+POST-0109,Product Review,Swiggy,Customer support solved my issue quickly. Thank you Swiggy!,positive,2802,614,61
+POST-0012,Product Review,Flipkart,"Super happy with the service, Flipkart really impressed me.",positive,2187,746,125
+POST-0342,Facebook,Uber,I received the support from Uber today.,neutral,1508,339,344
+POST-0330,Facebook,Amazon,The new feature is now visible in my account.,neutral,1872,246,110
+POST-0056,Instagram,Flipkart,Customer support solved my issue quickly. Thank you Flipkart!,positive,1154,619,107
+POST-0191,Product Review,Flipkart,I am frustrated because Flipkart ignored my complaint.,negative,2659,418,59
+POST-0001,Product Review,Flipkart,Customer support solved my issue quickly. Thank you Flipkart!,positive,1003,228,71
+POST-0066,Instagram,Swiggy,"Great experience with Swiggy, the support was excellent.",positive,1566,39,240
+POST-0102,Twitter/X,Airtel,I am satisfied with the product and would recommend it.,positive,79,767,276
+POST-0280,YouTube,Swiggy,The price is similar to other options in the market.,neutral,6,629,180
+POST-0186,Facebook,Paytm,Worst experience ever. The app crashed again and again.,negative,576,772,115
+POST-0261,Instagram,Swiggy,I will try the service this week and share feedback later.,neutral,316,302,51
+POST-0305,Instagram,Swiggy,The app has a new update with some changes.,neutral,1851,176,365
+POST-0340,YouTube,Paytm,I will try the service this week and share feedback later.,neutral,1609,631,378
+POST-0144,App Review,Airtel,I am frustrated because Airtel ignored my complaint.,negative,105,93,117
+POST-0336,Instagram,Uber,The app has a new update with some changes.,neutral,1613,382,173
+POST-0315,Instagram,Netflix,My order status changed to shipped this morning.,neutral,2905,230,177
+POST-0237,Instagram,Amazon,My order arrived damaged and nobody responded properly.,negative,1884,706,185
+POST-0107,YouTube,Flipkart,"Great experience with Flipkart, the product was excellent.",positive,2370,26,159
+POST-0308,App Review,Zomato,The product is available online and in selected stores.,neutral,497,205,71
+POST-0034,Product Review,Swiggy,I am satisfied with the product and would recommend it.,positive,877,552,67
+POST-0117,YouTube,Swiggy,Best purchase this month. Swiggy delivered outstanding quality.,positive,1145,610,359
+POST-0015,Instagram,Netflix,The app update is fantastic and much easier to use.,positive,2940,322,108
+POST-0271,Instagram,Airtel,I saw the advertisement but have not used the product yet.,neutral,1431,27,212
+POST-0246,App Review,Netflix,I received the support from Netflix today.,neutral,1441,519,37
+POST-0131,Instagram,Uber,Delivery was late and customer support did not help.,negative,2305,311,43
+POST-0024,App Review,Netflix,"The new campaign from Netflix is smooth, fast and reliable.",positive,626,382,390
+POST-0126,YouTube,Flipkart,The product quality is poor and not worth the money.,negative,1478,183,154
+POST-0150,Twitter/X,Netflix,Bad service. I will not recommend this brand to anyone.,negative,2107,1,336
+POST-0184,Instagram,Airtel,Delivery was late and customer support did not help.,negative,2209,374,271
+POST-0053,YouTube,Netflix,"Great experience with Netflix, the product was excellent.",positive,1000,378,145
+POST-0318,App Review,Spotify,The delivery estimate says it will arrive tomorrow.,neutral,631,175,337
+POST-0030,Facebook,Swiggy,Best purchase this month. Swiggy delivered outstanding quality.,positive,1794,529,231
+POST-0265,App Review,Swiggy,The brand announced a new campaign yesterday.,neutral,1838,239,273
+POST-0320,YouTube,Amazon,The product is available online and in selected stores.,neutral,2343,426,316
+POST-0299,Twitter/X,Amazon,The product is available online and in selected stores.,neutral,2642,375,185
+POST-0310,Instagram,Myntra,The delivery estimate says it will arrive tomorrow.,neutral,353,67,158
+POST-0043,Facebook,Myntra,"Fast delivery, clean packaging, and a very good experience.",positive,2711,735,249
+POST-0039,Instagram,Zomato,Customer support solved my issue quickly. Thank you Zomato!,positive,1894,255,38
+POST-0138,Product Review,Swiggy,I am frustrated because Swiggy ignored my complaint.,negative,2879,464,36
+POST-0346,Facebook,Spotify,I will try the service this week and share feedback later.,neutral,2788,248,16
+POST-0360,Twitter/X,Swiggy,The price is similar to other options in the market.,neutral,1352,734,241
+POST-0130,Twitter/X,Netflix,Worst experience ever. The app crashed again and again.,negative,1641,503,37
+POST-0232,YouTube,Zomato,"The new support is confusing, slow and full of bugs.",negative,491,7,254
+POST-0141,YouTube,Amazon,My order arrived damaged and nobody responded properly.,negative,2331,295,224
+POST-0270,Instagram,Netflix,The brand announced a new campaign yesterday.,neutral,1840,525,75
+POST-0016,Product Review,Myntra,I am satisfied with the product and would recommend it.,positive,585,271,71
+POST-0029,Facebook,Spotify,"The new experience from Spotify is smooth, fast and reliable.",positive,2208,773,373
+POST-0145,Twitter/X,Uber,I am frustrated because Uber ignored my complaint.,negative,2360,41,390
+POST-0325,Instagram,Paytm,My order status changed to shipped this morning.,neutral,2109,575,54
+POST-0329,App Review,Zomato,I saw the advertisement but have not used the product yet.,neutral,2042,315,254
+POST-0093,Facebook,Swiggy,The campaign was creative and the offer felt valuable.,positive,1355,555,238
+POST-0181,Instagram,Uber,The product quality is poor and not worth the money.,negative,2543,256,347
+POST-0136,Instagram,Zomato,The offer looked fake and the final price was higher.,negative,307,160,1
+POST-0115,Facebook,Flipkart,"The new support from Flipkart is smooth, fast and reliable.",positive,1903,583,312
+POST-0135,Product Review,Flipkart,The product quality is poor and not worth the money.,negative,1083,676,41
+POST-0021,Product Review,Spotify,"Great experience with Spotify, the app was excellent.",positive,2792,549,384
+POST-0202,Instagram,Spotify,Worst experience ever. The app crashed again and again.,negative,2707,26,67
+POST-0224,Instagram,Airtel,"Very disappointed with Airtel, the service is terrible.",negative,375,764,271
+POST-0327,Twitter/X,Zomato,The brand announced a new campaign yesterday.,neutral,1573,630,214
+POST-0194,App Review,Spotify,Delivery was late and customer support did not help.,negative,1699,670,50
+POST-0175,YouTube,Netflix,"Very disappointed with Netflix, the payment is terrible.",negative,1905,294,346
+POST-0064,Product Review,Airtel,"Super happy with the service, Airtel really impressed me.",positive,969,166,90
+POST-0196,Facebook,Swiggy,The product quality is poor and not worth the money.,negative,1485,101,351
+POST-0112,YouTube,Flipkart,I am satisfied with the product and would recommend it.,positive,2897,156,222
+POST-0242,Instagram,Netflix,The delivery estimate says it will arrive tomorrow.,neutral,626,778,388
+POST-0213,Facebook,Airtel,Bad service. I will not recommend this brand to anyone.,negative,1703,747,48
+POST-0192,Twitter/X,Zomato,I am frustrated because Zomato ignored my complaint.,negative,2017,118,49
+POST-0321,Product Review,Amazon,The new feature is now visible in my account.,neutral,1186,657,154
+POST-0079,Product Review,Uber,Best purchase this month. Uber delivered outstanding quality.,positive,1904,452,226
+POST-0303,App Review,Zomato,The price is similar to other options in the market.,neutral,2300,120,134
+POST-0317,Product Review,Netflix,The brand announced a new campaign yesterday.,neutral,2516,546,47
+POST-0113,Product Review,Zomato,Customer support solved my issue quickly. Thank you Zomato!,positive,2522,551,396
+POST-0114,Facebook,Myntra,The app update is fantastic and much easier to use.,positive,1099,330,125
+POST-0189,Facebook,Netflix,"The new experience is confusing, slow and full of bugs.",negative,443,691,119
+POST-0304,Instagram,Netflix,The delivery estimate says it will arrive tomorrow.,neutral,1169,710,251
+POST-0275,Facebook,Zomato,The delivery estimate says it will arrive tomorrow.,neutral,21,81,9
+POST-0160,App Review,Netflix,Refund process is painful and support keeps delaying.,negative,608,457,275
+POST-0258,Product Review,Spotify,My order status changed to shipped this morning.,neutral,523,686,359
+POST-0300,Twitter/X,Airtel,The delivery estimate says it will arrive tomorrow.,neutral,628,695,230
+POST-0082,Instagram,Swiggy,"I love this Swiggy delivery, it is amazing and very useful!",positive,189,250,243
+POST-0158,App Review,Airtel,The offer looked fake and the final price was higher.,negative,559,71,141
+POST-0239,Facebook,Spotify,I am frustrated because Spotify ignored my complaint.,negative,1390,226,170
+POST-0061,Twitter/X,Zomato,Best purchase this month. Zomato delivered outstanding quality.,positive,2385,565,75
+POST-0032,App Review,Spotify,"The new delivery from Spotify is smooth, fast and reliable.",positive,29,72,362
+POST-0285,App Review,Swiggy,My order status changed to shipped this morning.,neutral,546,45,180
+POST-0185,Instagram,Spotify,I am frustrated because Spotify ignored my complaint.,negative,1973,302,382
+POST-0287,Instagram,Myntra,The app has a new update with some changes.,neutral,2932,794,234
+POST-0006,Twitter/X,Swiggy,"Great experience with Swiggy, the offer was excellent.",positive,1556,99,183
+POST-0155,Twitter/X,Spotify,The product quality is poor and not worth the money.,negative,464,472,60
+POST-0169,Product Review,Flipkart,I am frustrated because Flipkart ignored my complaint.,negative,931,764,46
+POST-0137,Product Review,Airtel,My order arrived damaged and nobody responded properly.,negative,1924,298,16
+POST-0229,YouTube,Spotify,Bad service. I will not recommend this brand to anyone.,negative,454,290,347
+POST-0121,Product Review,Swiggy,My order arrived damaged and nobody responded properly.,negative,1511,484,283
+POST-0197,Product Review,Paytm,"The new campaign is confusing, slow and full of bugs.",negative,248,407,141
+POST-0134,App Review,Airtel,My order arrived damaged and nobody responded properly.,negative,246,624,378
+POST-0004,Facebook,Swiggy,"The new campaign from Swiggy is smooth, fast and reliable.",positive,1839,603,142
+POST-0128,Product Review,Netflix,Refund process is painful and support keeps delaying.,negative,420,12,293
+POST-0166,Product Review,Zomato,Delivery was late and customer support did not help.,negative,306,480,400
+POST-0351,App Review,Zomato,My order status changed to shipped this morning.,neutral,2237,362,346
+POST-0072,App Review,Airtel,"Great experience with Airtel, the experience was excellent.",positive,1577,590,97
+POST-0095,Facebook,Amazon,I am satisfied with the product and would recommend it.,positive,24,360,152
+POST-0049,Product Review,Flipkart,The app update is fantastic and much easier to use.,positive,2315,535,161
+POST-0206,Instagram,Myntra,My order arrived damaged and nobody responded properly.,negative,177,744,337
+POST-0045,Product Review,Spotify,Best purchase this month. Spotify delivered outstanding quality.,positive,234,51,299
+POST-0168,YouTube,Spotify,Refund process is painful and support keeps delaying.,negative,2216,36,316
+POST-0264,Product Review,Uber,I saw the advertisement but have not used the product yet.,neutral,178,420,186
+POST-0219,Instagram,Spotify,Refund process is painful and support keeps delaying.,negative,918,110,179
+POST-0208,Facebook,Airtel,Refund process is painful and support keeps delaying.,negative,301,82,164
+POST-0337,Instagram,Spotify,The product is available online and in selected stores.,neutral,2467,521,205
+POST-0313,Instagram,Spotify,The new feature is now visible in my account.,neutral,2620,601,93
+POST-0326,Facebook,Paytm,The app has a new update with some changes.,neutral,1095,460,126
+POST-0152,Product Review,Uber,Refund process is painful and support keeps delaying.,negative,211,208,136
+POST-0173,Instagram,Zomato,Worst experience ever. The app crashed again and again.,negative,2496,391,317
+POST-0008,Twitter/X,Flipkart,"Fast delivery, clean packaging, and a very good experience.",positive,1200,643,316
+POST-0345,Product Review,Uber,I received the delivery from Uber today.,neutral,2390,491,87
+POST-0132,App Review,Swiggy,Bad service. I will not recommend this brand to anyone.,negative,2483,610,316
+POST-0235,Twitter/X,Amazon,Refund process is painful and support keeps delaying.,negative,318,320,294
+POST-0084,Facebook,Airtel,"The new payment from Airtel is smooth, fast and reliable.",positive,604,671,352
+POST-0170,Product Review,Airtel,Worst experience ever. The app crashed again and again.,negative,1817,170,355
+POST-0058,Product Review,Amazon,The campaign was creative and the offer felt valuable.,positive,1133,45,1
+POST-0099,App Review,Airtel,"I love this Airtel experience, it is amazing and very useful!",positive,343,658,219
+POST-0140,Instagram,Flipkart,Delivery was late and customer support did not help.,negative,1088,145,36
+POST-0240,App Review,Zomato,Worst experience ever. The app crashed again and again.,negative,2173,522,99
+POST-0259,Product Review,Spotify,The price is similar to other options in the market.,neutral,2082,370,9
+POST-0069,Product Review,Netflix,"Fast delivery, clean packaging, and a very good experience.",positive,1637,695,274
+POST-0253,YouTube,Uber,My order status changed to shipped this morning.,neutral,1158,396,209
+POST-0269,App Review,Myntra,The app has a new update with some changes.,neutral,2913,528,63
+POST-0279,App Review,Myntra,I received the experience from Myntra today.,neutral,2588,527,294
+POST-0233,Instagram,Airtel,Bad service. I will not recommend this brand to anyone.,negative,2181,720,117
+POST-0146,App Review,Zomato,Refund process is painful and support keeps delaying.,negative,1139,185,299
+POST-0172,Instagram,Paytm,The product quality is poor and not worth the money.,negative,2175,421,289
+POST-0055,YouTube,Amazon,"Great experience with Amazon, the campaign was excellent.",positive,550,270,59
+POST-0309,Twitter/X,Swiggy,My order status changed to shipped this morning.,neutral,2269,586,188
+POST-0291,Facebook,Flipkart,The price is similar to other options in the market.,neutral,1801,395,173
+POST-0153,YouTube,Spotify,Refund process is painful and support keeps delaying.,negative,2860,496,62
+POST-0005,Product Review,Amazon,The campaign was creative and the offer felt valuable.,positive,1393,284,79
+POST-0338,Twitter/X,Spotify,I received the app from Spotify today.,neutral,561,730,170
+POST-0149,App Review,Netflix,"Very disappointed with Netflix, the subscription is terrible.",negative,1862,90,161
+POST-0096,App Review,Airtel,"Fast delivery, clean packaging, and a very good experience.",positive,2470,225,249
+POST-0254,Twitter/X,Paytm,My order status changed to shipped this morning.,neutral,269,337,48
+POST-0204,Instagram,Netflix,Bad service. I will not recommend this brand to anyone.,negative,2154,116,381
+POST-0019,Instagram,Amazon,"Super happy with the service, Amazon really impressed me.",positive,2787,432,305
+POST-0091,YouTube,Netflix,Best purchase this month. Netflix delivered outstanding quality.,positive,1309,553,41
+POST-0214,YouTube,Paytm,I am frustrated because Paytm ignored my complaint.,negative,1533,156,351
+POST-0090,Product Review,Spotify,"The new payment from Spotify is smooth, fast and reliable.",positive,1124,450,39
+POST-0020,Facebook,Flipkart,The app update is fantastic and much easier to use.,positive,1917,541,128
+POST-0274,Instagram,Paytm,I received the product from Paytm today.,neutral,1175,483,356
+POST-0119,App Review,Airtel,"The new payment from Airtel is smooth, fast and reliable.",positive,2828,487,330
+POST-0294,Twitter/X,Netflix,The app has a new update with some changes.,neutral,1343,676,151
+POST-0350,YouTube,Swiggy,I saw the advertisement but have not used the product yet.,neutral,2152,385,160
+POST-0046,App Review,Myntra,"Super happy with the service, Myntra really impressed me.",positive,232,520,41
+POST-0031,Instagram,Flipkart,"Great experience with Flipkart, the delivery was excellent.",positive,1384,21,301
+POST-0331,Twitter/X,Uber,I received the offer from Uber today.,neutral,1152,506,305
+POST-0147,Twitter/X,Airtel,Refund process is painful and support keeps delaying.,negative,1425,418,170
+POST-0165,Twitter/X,Flipkart,The offer looked fake and the final price was higher.,negative,1871,15,369
+POST-0148,Instagram,Paytm,"The new service is confusing, slow and full of bugs.",negative,1686,710,253
+POST-0103,Instagram,Amazon,"Great experience with Amazon, the offer was excellent.",positive,2669,41,386
+POST-0334,Instagram,Uber,My order status changed to shipped this morning.,neutral,2266,295,37
+POST-0245,Instagram,Paytm,I saw the advertisement but have not used the product yet.,neutral,279,480,226
+POST-0244,Product Review,Uber,The delivery estimate says it will arrive tomorrow.,neutral,2633,650,319
+POST-0335,Facebook,Airtel,The new feature is now visible in my account.,neutral,1145,638,348
+POST-0209,Twitter/X,Uber,Delivery was late and customer support did not help.,negative,1126,639,324
+POST-0081,YouTube,Spotify,"Great experience with Spotify, the experience was excellent.",positive,962,688,158
+POST-0282,Twitter/X,Spotify,The new feature is now visible in my account.,neutral,2228,519,259
+POST-0003,Instagram,Flipkart,"Fast delivery, clean packaging, and a very good experience.",positive,2465,27,287
+POST-0071,App Review,Amazon,The campaign was creative and the offer felt valuable.,positive,1415,746,160
+POST-0349,Product Review,Uber,I received the payment from Uber today.,neutral,2890,141,265
+POST-0052,Twitter/X,Uber,"Great experience with Uber, the experience was excellent.",positive,2202,218,259
